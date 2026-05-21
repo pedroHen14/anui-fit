@@ -1,12 +1,15 @@
 {
   "name": "anui-fit",
   "version": "0.0.1",
-  "description": "Monorepo for anui-fit project",
+  "description": "Plataforma de Aprendizagem - Monorepo TypeScript",
   "private": true,
-  "workspaces": [
-    "apps/*",
-    "packages/*"
-  ],
+  "packageManager": "pnpm@8.0.0",
+  "pnpm": {
+    "workspaces": [
+      "apps/*",
+      "packages/*"
+    ]
+  },
   "scripts": {
     "dev": "turbo run dev",
     "build": "turbo run build",

@@ -1,0 +1,28 @@
+{
+  "name": "@repo/mobile",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "dev": "expo start",
+    "build": "eas build",
+    "type-check": "tsc --noEmit",
+    "lint": "eslint . --ext ts,tsx"
+  },
+  "dependencies": {
+    "expo": "^50.0.0",
+    "react": "^18.2.0",
+    "react-native": "^0.73.0",
+    "expo-router": "^2.0.0",
+    "nativewind": "^2.0.0",
+    "zustand": "^4.4.0",
+    "@tanstack/react-query": "^5.0.0",
+    "expo-secure-store": "^13.0.0",
+    "@repo/shared": "*"
+  },
+  "devDependencies": {
+    "@repo/config": "*",
+    "@types/react": "^18.2.0",
+    "typescript": "^5.3.0",
+    "eas-cli": "^5.0.0"
+  }
+}
