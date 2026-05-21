@@ -27,7 +27,7 @@ Se um utilitário precisar de qualquer uma dessas dependências, ele não perten
 
 - **Schemas Zod** — definição e validação dos contratos de request/response da API
 - **Tipos TypeScript** inferidos dos schemas Zod (`z.infer<typeof Schema>`)
-- **Enums** compartilhados entre apps (ex: roles de usuário, status de curso, tipos de conteúdo)
+- **Enums** compartilhados entre apps (ex: roles de usuário, objetivos, sexo, nível de atividade, status de assinatura)
 - **Utilitários puros** — funções sem efeito colateral que operam apenas sobre dados (ex: formatadores, calculadores de progresso)
 
 ## O que não pertence aqui
