@@ -1,0 +1,13 @@
+import { Stack } from 'expo-router';
+
+export default function AnamneseLayout() {
+  return (
+    <Stack
+      screenOptions={{
+        headerShown: false,
+      }}
+    >
+      <Stack.Screen name="[step]" />
+    </Stack>
+  );
+}

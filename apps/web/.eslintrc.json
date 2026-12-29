@@ -1,0 +1,6 @@
+{
+  "extends": ["@repo/config/eslint"],
+  "parserOptions": {
+    "project": "./tsconfig.json"
+  }
+}
